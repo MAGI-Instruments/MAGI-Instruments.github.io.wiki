@@ -6,6 +6,9 @@ Creates the virtual environment in the `.venv` directory. Needs to be activated 
 
 # Windows
 
+Install MS C++ build tools:
+https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
 Activating virtual environment:
 
 Execute: `.\.venv\Scripts\Activate.ps1`
